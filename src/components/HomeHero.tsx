@@ -4,6 +4,8 @@ import gsap from "gsap";
 import { ArrowRight } from "lucide-react";
 import { HeroStage, type HeroSlide } from "@/components/hero-stage";
 import heroDrinks from "@/assets/hero-drinks.jpg";
+import drinksPhoto from "@/assets/presotea-milk-tea-matcha-fruit-tea.webp";
+import cupPhoto from "@/assets/presotea-classic-milk-tea-in-store.webp";
 import storeImg from "@/assets/presotea-store.jpg";
 import teaLeaves from "@/assets/tea-leaves-bg.jpg";
 
@@ -104,7 +106,7 @@ const SLIDES: HeroSlide[] = [
     ),
   },
   {
-    kind: "photo", src: heroDrinks, alt: "Matcha milk tea, classic milk tea and fruit tea with tapioca pearls", reveal: "shutters", textFx: "blur",
+    kind: "photo", src: drinksPhoto, alt: "Matcha milk tea, classic milk tea and fruit tea on a tea shop counter", reveal: "shutters", textFx: "blur",
     content: (
       <Copy
         eyebrow="01 · The menu"
@@ -115,14 +117,14 @@ const SLIDES: HeroSlide[] = [
     ),
   },
   {
-    kind: "photo", src: teaLeaves, alt: "Fresh green tea leaves", reveal: "circle", textFx: "lines",
+    kind: "photo", src: cupPhoto, alt: "Classic milk tea with pearls held up in a Presotea store", reveal: "circle", textFx: "lines",
     content: (
       <Copy
-        eyebrow="02 · The leaves"
-        title={<>Green, black, jasmine, <span style={{ color: YELLOW }}>matcha and sencha.</span></>}
-        body="An extensive range of premium teas, sourced directly from Taiwan, so the tea is the flavour you taste first."
-        primary={{ label: "Our story", to: "/about" }}
-        secondary={{ label: "View menu", to: "/menu" }}
+        eyebrow="02 · Your cup"
+        title={<>Classic milk tea, <span style={{ color: YELLOW }}>brewed to order.</span></>}
+        body="Taiwan black tea pressure-brewed the moment you order, with milk and chewy tapioca pearls."
+        primary={{ label: "See the drinks", to: "/menu" }}
+        secondary={{ label: "Our story", to: "/about" }}
       />
     ),
   },
