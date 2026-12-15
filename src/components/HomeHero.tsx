@@ -7,9 +7,10 @@ import heroDrinks from "@/assets/hero-drinks.jpg";
 import storeImg from "@/assets/presotea-store.jpg";
 import teaLeaves from "@/assets/tea-leaves-bg.jpg";
 
-// Header is fixed 80px (main has pt-20). Desktop 80% max 750px with the next section peeking.
+// Header is solid, fixed 80px (main has pt-20), so the hero starts below it.
+// Phone max(440, min(560, 100svh-80-120)) · tablet portrait min(70svh, 640) · laptop/desktop min(80svh, 750, 100svh-80-64), never below 460.
 const HERO_H =
-  "h-[max(460px,min(560px,calc(100svh-200px)))] md:h-[min(70svh,640px)] lg:h-[max(480px,min(80svh,750px,calc(100svh-150px)))]";
+  "h-[max(440px,min(560px,calc(100svh-200px)))] md:h-[min(70svh,640px)] lg:h-[max(460px,min(80svh,750px,calc(100svh-144px)))]";
 
 const GREEN = "#127547";
 const YELLOW = "#EDC93A";
@@ -68,17 +69,17 @@ function Copy({ eyebrow, title, body, main = false, primary, secondary, aside, n
 }) {
   const H = main ? "h1" : "h2";
   return (
-    <div className="container-wide relative flex h-full items-center gap-10">
-      <div className={`flex flex-col gap-5 md:gap-6 ${narrow ? "max-w-[560px]" : "max-w-[680px]"}`}>
+    <div className="container-wide relative flex h-full items-center gap-10 pb-14 pt-4">
+      <div className={`flex flex-col gap-4 md:gap-6 [@media(max-height:760px)]:gap-4 ${narrow ? "max-w-[560px]" : "max-w-[680px]"}`}>
         <p data-hero-in className="text-xs font-extrabold uppercase tracking-[0.22em]" style={{ color: YELLOW }}>{eyebrow}</p>
-        <H data-hero-title className="text-[clamp(34px,5.2vw,68px)] font-black leading-[1.04] text-white">{title}</H>
-        <p data-hero-in className="max-w-[520px] text-base leading-relaxed text-white/85 md:text-lg">{body}</p>
+        <H data-hero-title className="text-[clamp(30px,min(5.2vw,7.6svh),68px)] font-black leading-[1.04] text-white">{title}</H>
+        <p data-hero-in className="max-w-[520px] text-[15px] leading-relaxed text-white/85 md:text-lg [@media(max-height:700px)]:hidden">{body}</p>
         <div data-hero-in className="flex flex-wrap gap-3">
-          <Link to={primary.to} className="btn-funnel !px-7 !py-4 !text-base">
+          <Link to={primary.to} className="btn-funnel !px-5 !py-3 !text-sm md:!px-7 md:!py-4 md:!text-base">
             {primary.label} <ArrowRight className="ml-2" size={18} />
           </Link>
           {secondary && (
-            <Link to={secondary.to} className="btn-funnel-outline !px-7 !py-4 !text-base">{secondary.label}</Link>
+            <Link to={secondary.to} className="btn-funnel-outline !px-5 !py-3 !text-sm md:!px-7 md:!py-4 md:!text-base">{secondary.label}</Link>
           )}
         </div>
       </div>
@@ -98,7 +99,7 @@ const SLIDES: HeroSlide[] = [
         body="High-temperature, high-pressure brewing pulls the essence out of real tea leaves. Every cup made fresh to order."
         primary={{ label: "View full menu", to: "/menu" }}
         secondary={{ label: "Find a store", to: "/store-locations" }}
-        aside={<div className="hidden h-[78%] flex-1 md:block"><TiltCollage /></div>}
+        aside={<div className="hidden h-[78%] flex-1 lg:block"><TiltCollage /></div>}
       />
     ),
   },
