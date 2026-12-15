@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle, Star, Leaf, Globe, Award, Clock, Zap, ShieldCheck, Heart } from "lucide-react";
 import Layout from "@/components/Layout";
-import heroDrinks from "@/assets/hero-drinks.jpg";
+import HomeHero from "@/components/HomeHero";
 import mascot from "@/assets/presotea-mascot.png";
 import storeImg from "@/assets/presotea-store.jpg";
 
@@ -41,34 +41,7 @@ const Index = () => (
     {/* ═══════════════════════════════════════════════════════ */}
     {/* STEP 1: HOOK — Attention-Grabbing Hero */}
     {/* ═══════════════════════════════════════════════════════ */}
-    <section className="relative min-h-[90vh] flex items-center gradient-hero overflow-hidden">
-      <div className="absolute inset-0 opacity-20">
-        <img src={heroDrinks} alt="" className="w-full h-full object-cover" aria-hidden="true" />
-      </div>
-      <div className="relative container-wide py-20 md:py-28 text-center">
-        <motion.div initial="hidden" animate="visible" variants={stagger}>
-          <motion.div variants={fadeUp} className="mb-6">
-            <span className="inline-flex items-center gap-2 bg-secondary text-secondary-foreground px-5 py-2 rounded-full text-sm font-bold">
-              <Leaf size={16} /> Established Since 2006 · 300+ Stores Worldwide
-            </span>
-          </motion.div>
-          <motion.h1 variants={fadeUp} className="heading-xl text-primary-foreground mb-6 max-w-4xl mx-auto">
-            Fresh Bubble Tea Brewed with Premium Taiwan Tea Leaves
-          </motion.h1>
-          <motion.p variants={fadeUp} className="text-body text-primary-foreground/85 mb-10 max-w-2xl mx-auto">
-            Presotea has invented a new brewing technology by using high-temperature and high-pressure machine to extract the essence of tea. Quality you can taste in every sip.
-          </motion.p>
-          <motion.div variants={fadeUp} className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link to="/menu" className="btn-funnel">
-              View Full Menu <ArrowRight className="ml-2" size={20} />
-            </Link>
-            <Link to="/contact" className="btn-funnel-outline">
-              Contact Us
-            </Link>
-          </motion.div>
-        </motion.div>
-      </div>
-    </section>
+    <HomeHero />
 
     {/* ═══════════════════════════════════════════════════════ */}
     {/* STEP 2: PROBLEM — Pain Point */}
