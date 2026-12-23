@@ -191,7 +191,7 @@ export function Hero() {
                     {/* tea picker: the five tea bases from the menu, as leaves */}
                     <div className="absolute inset-x-0 bottom-0 flex justify-center gap-1 px-2 lg:bottom-[88px] lg:gap-2" role="radiogroup" aria-label="Pick a tea">
                       {TEAS.map((x, k) => (
-                        <button key={x.key} role="radio" aria-checked={k === tea} onClick={() => setTea(k)} className={`group flex min-h-11 items-center gap-1.5 rounded-full px-2.5 text-[14px] font-semibold transition-colors lg:px-3.5 lg:text-[15px] ${k === tea ? "bg-ink text-cream" : "bg-card/85 text-ink hover:bg-card"}`}>
+                        <button key={x.key} role="radio" aria-checked={k === tea} onClick={() => setTea(k)} className={`group flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-full px-2.5 text-[14px] font-semibold transition-colors lg:px-3.5 lg:text-[15px] ${k === tea ? "bg-ink text-cream" : "bg-card/85 text-ink hover:bg-card"}`}>
                           <LeafShape color={x.liquid} className="h-4 w-4 shrink-0 transition-transform group-hover:rotate-[-12deg]" />
                           <span className={k === tea ? "" : "max-sm:sr-only"}>{x.name}</span>
                         </button>

@@ -215,7 +215,7 @@ function Story() {
         <div className="pad-straw grid items-center gap-14 lg:grid-cols-[1fr_1fr]">
           <div>
             <p className="rv kicker text-leaf"><LeafShape className="h-4 w-4" />Our story</p>
-            <p className="rv mt-4 font-display text-[96px] leading-[0.9] text-leaf md:text-[150px]"><Count to={2006} /></p>
+            <p className="rv mt-4 font-display text-[96px] leading-[0.9] text-leaf md:text-[150px]">2006</p>
             <h2 className="rv mt-3 text-[40px] md:text-[56px]">Born in Taiwan, now in BC.</h2>
             <p className="rv mt-6 max-w-[50ch] text-[18px] text-dim">{FACTS.story} With more than 300 franchise stores opened since its first launch, Presotea is also now in Canada, China, Indonesia and Australia.</p>
             <dl className="rv mt-10 grid max-w-[520px] grid-cols-2 gap-6 border-t border-cream/15 pt-8">
