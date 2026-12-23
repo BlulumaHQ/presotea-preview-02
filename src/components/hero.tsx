@@ -38,7 +38,7 @@ const SLIDES: Slide[] = [
     key: "favourites", img: PHOTOS.lineup.src, alt: PHOTOS.lineup.alt, pos: "50% 60%", reveal: "leaf", fx: "steep",
     kicker: "Feature drinks",
     title: ["All-time", "favourites."],
-    body: "Classic Milk Tea, Taro Milk Tea, Matcha Latte and Brown Sugar Boba. Get one today at a Presotea in BC.",
+    body: "Milk tea, matcha and fruit tea, freshly made with pearls. See our feature drinks, then get one today at a Presotea in BC.",
     ctas: (
       <>
         <a href="#drinks" className="btn btn-leaf">See the favourites</a>
@@ -186,7 +186,7 @@ export function Hero() {
               {i === 0 && (
                 <>
                   <div className="leaf-tile absolute inset-0" />
-                  <div className="absolute inset-x-0 top-0 h-[46%] lg:inset-y-0 lg:left-auto lg:right-0 lg:h-auto lg:w-[56%]" onPointerEnter={() => setHold(true)} onPointerLeave={() => setHold(false)}>
+                  <div className="absolute inset-x-0 top-0 h-[44%] [@media(max-height:760px)]:h-[37%] lg:inset-y-0 lg:left-auto lg:right-0 lg:!h-auto lg:w-[56%]" onPointerEnter={() => setHold(true)} onPointerLeave={() => setHold(false)}>
                     <BrewBar tea={tea} paused={i !== cur} onCycle={() => setTea((k) => (k + 1) % TEAS.length)} className="absolute inset-x-0 top-0 h-[calc(100%-58px)] w-full lg:h-[calc(100%-150px)]" />
                     {/* tea picker: the five tea bases from the menu, as leaves */}
                     <div className="absolute inset-x-0 bottom-0 flex justify-center gap-1 px-2 lg:bottom-[88px] lg:gap-2" role="radiogroup" aria-label="Pick a tea">
@@ -221,7 +221,7 @@ export function Hero() {
                     ))}
                   </T>
                 ); })()}
-                <p data-in className={`mt-4 max-w-[46ch] text-[16px] leading-[1.6] md:text-[18px] max-md:line-clamp-3 ${i === 0 ? "text-sub" : "text-cream/90"}`}>{s.body}</p>
+                <p data-in className={`mt-4 max-w-[46ch] text-[16px] leading-[1.6] md:text-[18px] max-md:line-clamp-3 max-md:[@media(max-height:760px)]:line-clamp-2 ${i === 0 ? "text-sub" : "text-cream/90"}`}>{s.body}</p>
                 <div data-in className="hero-ctas mt-6 flex flex-wrap gap-3">{s.ctas}</div>
               </div>
             </div>

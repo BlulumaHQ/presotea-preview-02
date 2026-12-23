@@ -232,7 +232,7 @@ p { text-wrap: pretty; }
 .wave-top::after { content: ""; position: absolute; left: 0; right: 0; top: -39px; height: 40px; background: inherit; -webkit-mask: var(--wv) 0 0 / 100% 100% no-repeat; mask: var(--wv) 0 0 / 100% 100% no-repeat; pointer-events: none; }
 
 /* Hero */
-.hero-title { font-size: clamp(46px, 12.5vw, 58px); }
+.hero-title { font-size: clamp(44px, 12.5vw, 58px); }
 @media (min-width: 768px) { .hero-title { font-size: 80px; } }
 @media (min-width: 1024px) { .hero-title { font-size: min(84px, 10.5svh); } }
 .hs { position: absolute; inset: 0; visibility: hidden; }
@@ -282,3 +282,4 @@ html.ld .ld-sheet { display: grid; place-items: center; position: fixed; inset: 
   .rv { opacity: 1; transform: none; transition: none; }
 }
 }
+@media (max-width: 400px) { .hero-ctas { flex-wrap: nowrap; gap: 10px; } .hero-ctas .btn { padding: 0 17px; font-size: 16px; white-space: nowrap; } }

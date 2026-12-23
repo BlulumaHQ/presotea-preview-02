@@ -199,7 +199,6 @@ function Drinks() {
         </div>
         <div className="pad-straw rv mt-14 flex flex-wrap items-center gap-4">
           <Magnetic><FakeLink href="/menu" className="btn btn-ink">See the full menu</FakeLink></Magnetic>
-          <p className="text-[15px] text-sub">Drawings of the drinks. Menu and prices on the menu page.</p>
         </div>
       </div>
     </section>
